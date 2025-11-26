@@ -1,0 +1,32 @@
+# Google Agent Development Kit (ADK)
+google-genai
+google-generativeai
+
+# Data Analysis
+pandas
+numpy
+matplotlib
+seaborn
+
+# Web & API Tools
+requests
+beautifulsoup4
+
+# Agent Framework Support
+python-dotenv
+pydantic
+
+# Logging & Evaluation
+structlog
+rich
+
+# Testing
+pytest
+pytest-asyncio
+
+# PDF Generation
+reportlab
+Pillow
+
+# Web UI
+streamlit>=1.28.0

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+
+# Runtime files
+logs/*.log
+logs/*.json
+data/*.pdf
+data/memory/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Distribution
+dist/
+build/
+*.egg-info/

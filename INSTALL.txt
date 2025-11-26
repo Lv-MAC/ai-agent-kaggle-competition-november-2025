@@ -1,0 +1,67 @@
+===============================================================================
+  ENTERPRISE RESEARCH ASSISTANT - INSTALLATION GUIDE
+===============================================================================
+
+QUICK START (5 MINUTES):
+
+1. Install Python 3.8+ if you don't have it
+   Download from: https://www.python.org/downloads/
+
+2. Open terminal/command prompt in this folder
+
+3. Install dependencies:
+   pip install -r requirements.txt
+
+4. Get a FREE Google API key:
+   https://makersuite.google.com/app/apikey
+
+5. Create a file called ".env" in this folder with:
+   GOOGLE_API_KEY=your_api_key_here
+
+6. Run the application:
+   streamlit run app.py
+
+7. Your browser will open automatically to http://localhost:8501
+
+THAT'S IT! 🎉
+
+===============================================================================
+
+TROUBLESHOOTING:
+
+Q: "pip: command not found"
+A: Make sure Python is installed and added to PATH
+
+Q: "API key not valid"
+A: Check your .env file has the correct key with no quotes
+
+Q: "Port 8501 already in use"
+A: Run: streamlit run app.py --server.port 8502
+
+Q: Need help?
+A: See QUICKSTART.md for detailed instructions
+
+===============================================================================
+
+WHAT TO DO AFTER INSTALLATION:
+
+1. Enter a research query (or click examples)
+2. Click "Start Research"
+3. View results in tabs
+4. Download PDF report from "Download" tab
+
+===============================================================================
+
+FOR KAGGLE JUDGES:
+
+This project demonstrates:
+✓ Multi-Agent System (6 agents)
+✓ Tool Calling & APIs (Gemini)
+✓ Memory Management
+✓ Evaluation & Logging
+✓ Fact-Checking & Validation
+✓ Professional Web UI
+
+Ready to test all features in 10 minutes!
+
+===============================================================================

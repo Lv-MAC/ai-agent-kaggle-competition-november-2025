@@ -1,0 +1,10 @@
+[client]
+showErrorDetails = false
+toolbarMode = "minimal"
+
+[runner]
+magicEnabled = true
+
+[server]
+headless = true
+runOnSave = false
